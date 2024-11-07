@@ -12,6 +12,15 @@ Here is Yiqiao Mao. I am a Ph.D. candidate majoring in Software Engineering at S
 
 ## Publications
 ---
+- Multi-Modal Non-Redundant Clustering via Sufficiency Complementary Mining.  
+**Yiqiao Mao**, Xiaoqiang Yan, Qiang Guo, and Yangdong Ye.  
+IEEE Transactions on	Industrial Informatics, 2024. (中科院1区 SCI, IF: 11.7)
+
+
+- ProNet: A Contrastive Propagation Network for Multimodal Lifelong Clustering  
+**Yiqiao Mao**, ZiruiHu, Qiang Guo, Xiaoqiang Yan, and Yangdong Ye.  
+Knowledge-based Systems, 2024. (中科院1区 SCI, IF: 8.1)
+
 
 - Contrastive Cross-Modal Clustering with Twin Network.  
 **Yiqiao Mao**, Xiaoqiang Yan, Shizhe Hu, and Yangdong Ye.  
