@@ -5,90 +5,41 @@
 # For technical reasons, this file is *NOT* reloaded automatically when you use
 # `jekyll serve`. If you change this file, please restart the server process.
 
-# Site Settings
-locale                   : "en-US"
-title                    : "Yiqiao Mao"
-title_separator          : "-"
-name                     : &name "Yiqiao Mao"
-description              : &description "Yiqiao Mao (毛奕桥), Zhengzhou University. Multi-modal clustering, continual learning, information bottleneck."
-url                      : https://maoyiqiao.github.io # the base hostname & protocol for your site
-baseurl                  : "" # the subpath of your site, e.g. "/blog"
+# -----------------------------------------------------------------------------
+# Site settings
+# -----------------------------------------------------------------------------
+title                    : "Yiqiao Mao's Homepage"
+description              : # "Yiqiao Mao (毛奕桥), School of Cyber Science and Engineering, Zhengzhou University."
 repository               : "maoyiqiao/maoyiqiao.github.io"
-teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
-breadcrumbs              : false # true, false (default)
-words_per_minute         : 160
-future                   : true
-read_more                : "disabled" # if enabled, adds "Read more" links to excerpts
-talkmap_link             : false #change to true to add link to talkmap on talks page
-comments:
-  provider               : # false (default), "disqus", "discourse", "facebook", "google-plus", "staticman", "custom"
-  disqus:
-    shortname            :
-  discourse:
-    server               : # https://meta.discourse.org/t/embedding-discourse-comments-via-javascript/31963 , e.g.: meta.discourse.org
-  facebook:
-    appid                :
-    num_posts            : # 5 (default)
-    colorscheme          : # "light" (default), "dark"
-staticman:
-  allowedFields          : ['name', 'email', 'url', 'message']
-  branch                 : "gh-pages" # "master", "gh-pages"
-  commitMessage          : "New comment."
-  filename               : comment-{@timestamp}
-  format                 : "yml"
-  moderation             : true
-  path                   : "_data/comments/{options.slug}"
-  requiredFields         : ['name', 'email', 'message']
-  transforms:
-    email                : "md5"
-  generatedFields:
-    date:
-      type               : "date"
-      options:
-        format           : "iso8601" # "iso8601" (default), "timestamp-seconds", "timestamp-milliseconds"
-atom_feed:
-  path                   : # blank (default) uses feed.xml
+url                      : "https://maoyiqiao.github.io"
+google_scholar_stats_use_cdn : true
 
-# SEO Related
-google_site_verification :
-bing_site_verification   :
-alexa_site_verification  :
-yandex_site_verification :
+# google analytics. Example: G-XXXXXXXXXX
+google_analytics_id      :  # get google_analytics_id from https://analytics.google.com/analytics/
 
-# Social Sharing
-twitter:
-  username               : &twitter
-facebook:
-  username               :
-  app_id                 :
-  publisher              :
-og_image                 :  # Open Graph/Twitter default site image
-# For specifying social profiles
-# - https://developers.google.com/structured-data/customize/social-profiles
-social:
-  type                   : # Person or Organization (defaults to Person)
-  name                   : # If the user or organization name differs from the site's name
-  links: # An array of links to social media profiles
+# SEO Related   SEO verification tokens
+google_site_verification :  # get google_site_verification from https://search.google.com/search-console/about
+bing_site_verification   :  # get bing_site_verification from https://www.bing.com/webmasters/about
+baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.baidu.com/login/index?u=/site/index
 
-
-# Analytics
-analytics:
-  provider               :  "google-universal" # false (default), "google", "google-universal", "custom"
-  google:
-    tracking_id          :
-
-
-# Site Author
+# -----------------------------------------------------------------------------
+# Site author
+# -----------------------------------------------------------------------------
 author:
   name             : "Yiqiao Mao"
-  avatar           : "profile.jpg"
-  bio              : # "Your biography for the left-hand sidebar"
-  location         : "Zhengzhou, China"
-  employer         : "Zhengzhou University"
-  pubmed           : # "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
-  googlescholar    : "https://scholar.google.com/citations?user=v3hRgMwAAAAJ"
+  name_zh          : "毛奕桥"
+  avatar           : "images/avatar.jpg"
+  bio              : "Zhengzhou University"
+  employer         :
+  location         :
   email            : "yqmao@zzu.edu.cn"
-  researchgate     :  # example: "https://www.researchgate.net/profile/yourprofile"
+  email2           :
+  dblp             : "https://dblp.org/pid/238/5991.html"
+  orcid            : "https://orcid.org/0000-0002-9997-1805"
+  googlescholar    : "https://scholar.google.com/citations?user=v3hRgMwAAAAJ&hl=en"
+  researchgate     :
+  github           :
+  pubmed           : 
   uri              :
   bitbucket        :
   codepen          :
@@ -96,20 +47,18 @@ author:
   flickr           :
   facebook         :
   foursquare       :
-  github           : # "ZhongchuanSun"
   google_plus      :
   keybase          :
   instagram        :
-  impactstory      : #"https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
+  impactstory      : # e.g., "https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
   lastfm           :
-  linkedin         :
-  orcid            : "https://orcid.org/0000-0002-9997-1805" 
+  linkedin         : # e.g., "linkedin username"
   pinterest        :
   soundcloud       :
-  stackoverflow    : # http://stackoverflow.com/users/123456/username
+  stackoverflow    : # e.g., http://stackoverflow.com/users/123456/username
   steam            :
   tumblr           :
-  twitter          : #"replacethistwitterhandle"
+  twitter          : 
   vine             :
   weibo            :
   xing             :
@@ -117,18 +66,24 @@ author:
   wikipedia        :
 
 
-# Reading Files
+# -----------------------------------------------------------------------------
+# Reading files
+# -----------------------------------------------------------------------------
 include:
   - .htaccess
   - _pages
   - files
 exclude:
+  - run_server.sh
+  - README.md
+  - docs
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache
   - .bundle
   - .jekyll-assets-cache
   - .sass-cache
+  - .github
   - CHANGELOG
   - Capfile
   - Gemfile
@@ -153,15 +108,18 @@ encoding: "utf-8"
 markdown_ext: "markdown,mkdown,mkdn,mkd,md"
 
 
+# -----------------------------------------------------------------------------
 # Conversion
+# -----------------------------------------------------------------------------
 markdown: kramdown
 highlighter: rouge
 lsi: false
 excerpt_separator: "\n\n"
 incremental: false
 
-
+# -----------------------------------------------------------------------------
 # Markdown Processing
+# -----------------------------------------------------------------------------
 kramdown:
   input: GFM
   hard_wrap: false
@@ -172,99 +130,45 @@ kramdown:
   smart_quotes: lsquo,rsquo,ldquo,rdquo
   enable_coderay: false
 
-
-# Collections
-collections:
-  teaching:
-    output: true
-    permalink: /:collection/:path/
-  publications:
-    output: true
-    permalink: /:collection/:path/
-  portfolio:
-    output: true
-    permalink: /:collection/:path/
-  talks:
-    output: true
-    permalink: /:collection/:path/
-
-
+# -----------------------------------------------------------------------------
 # Defaults
+# -----------------------------------------------------------------------------
 defaults:
-  # _posts
-  - scope:
-      path: ""
-      type: posts
-    values:
-      layout: single
-      author_profile: true
-      read_time: true
-      comments: true
-      share: true
-      related: true
   # _pages
   - scope:
       path: ""
       type: pages
     values:
-      layout: single
+      layout: default
       author_profile: true
-  # _teaching
-  - scope:
-      path: ""
-      type: teaching
-    values:
-      layout: single
-      author_profile: true
-      share: true
-      comments: true
-  # _publications
-  - scope:
-      path: ""
-      type: publications
-    values:
-      layout: single
-      author_profile: true
-      share: true
-      comments: true
-  # _portfolio
-  - scope:
-      path: ""
-      type: portfolio
-    values:
-      layout: single
-      author_profile: true
-      share: true
-      comment: true
-  # _talks
-  - scope:
-      path: ""
-      type: talks
-    values:
-      layout: talk
-      author_profile: true
-      share: true
 
+
+# -----------------------------------------------------------------------------
 # Sass/SCSS
+# -----------------------------------------------------------------------------
 sass:
   sass_dir: _sass
   style: compressed # http://sass-lang.com/documentation/file.SASS_REFERENCE.html#output_style
 
 
-# Outputting
+# -----------------------------------------------------------------------------
+# Output
+# -----------------------------------------------------------------------------
 permalink: /:categories/:title/
-# paginate: 5 # amount of posts to show
-# paginate_path: /page:num/
-timezone: America/Los_Angeles # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
+timezone: Asia/Shanghai # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
 
 
+# -----------------------------------------------------------------------------
 # Plugins
+# -----------------------------------------------------------------------------
 plugins:
   - jekyll-paginate
   - jekyll-sitemap
   - jekyll-gist
   - jekyll-feed
   - jekyll-redirect-from
+
+# GitHub Pages safe-mode allowlist
 # mimic GitHub Pages with --safe
 whitelist:
   - jekyll-paginate
@@ -274,36 +178,9 @@ whitelist:
   - jemoji
 
 
-# Archives
-#  Type
-#  - GitHub Pages compatible archive pages built with Liquid ~> type: liquid (default)
-#  - Jekyll Archives plugin archive pages ~> type: jekyll-archives
-#  Path (examples)
-#  - Archive page should exist at path when using Liquid method or you can
-#    expect broken links (especially with breadcrumbs enabled)
-#  - <base_path>/tags/my-awesome-tag/index.html ~> path: /tags/
-#  - <base_path/categories/my-awesome-category/index.html ~> path: /categories/
-#  - <base_path/my-awesome-category/index.html ~> path: /
-category_archive:
-  type: liquid
-  path: /categories/
-tag_archive:
-  type: liquid
-  path: /tags/
-# https://github.com/jekyll/jekyll-archives
-# jekyll-archives:
-#   enabled:
-#     - categories
-#     - tags
-#   layouts:
-#     category: archive-taxonomy
-#     tag: archive-taxonomy
-#   permalinks:
-#     category: /categories/:name/
-#     tag: /tags/:name/
-
-
-# HTML Compression
+# -----------------------------------------------------------------------------
+# HTML compression
+# -----------------------------------------------------------------------------
 # - http://jch.penibelst.de/
 compress_html:
   clippings: all

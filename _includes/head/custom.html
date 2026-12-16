@@ -1,38 +1,123 @@
-{% include base_path %}
+<link rel="apple-touch-icon" sizes="180x180" href="{{ '/images/apple-touch-icon.png' | relative_url }}">
+<link rel="icon" type="image/png" sizes="32x32" href="{{ '/images/favicon-32x32.png' | relative_url }}">
+<link rel="icon" type="image/png" sizes="16x16" href="{{ '/images/favicon-16x16.png' | relative_url }}">
+<link rel="manifest" href="{{ '/images/site.webmanifest' | relative_url }}">
 
-<!-- start custom head snippets -->
-
-<link rel="apple-touch-icon" sizes="57x57" href="{{ base_path }}/images/apple-touch-icon-57x57.png?v=M44lzPylqQ">
-<link rel="apple-touch-icon" sizes="60x60" href="{{ base_path }}/images/apple-touch-icon-60x60.png?v=M44lzPylqQ">
-<link rel="apple-touch-icon" sizes="72x72" href="{{ base_path }}/images/apple-touch-icon-72x72.png?v=M44lzPylqQ">
-<link rel="apple-touch-icon" sizes="76x76" href="{{ base_path }}/images/apple-touch-icon-76x76.png?v=M44lzPylqQ">
-<link rel="apple-touch-icon" sizes="114x114" href="{{ base_path }}/images/apple-touch-icon-114x114.png?v=M44lzPylqQ">
-<link rel="apple-touch-icon" sizes="120x120" href="{{ base_path }}/images/apple-touch-icon-120x120.png?v=M44lzPylqQ">
-<link rel="apple-touch-icon" sizes="144x144" href="{{ base_path }}/images/apple-touch-icon-144x144.png?v=M44lzPylqQ">
-<link rel="apple-touch-icon" sizes="152x152" href="{{ base_path }}/images/apple-touch-icon-152x152.png?v=M44lzPylqQ">
-<link rel="apple-touch-icon" sizes="180x180" href="{{ base_path }}/images/apple-touch-icon-180x180.png?v=M44lzPylqQ">
-<link rel="icon" type="image/png" href="{{ base_path }}/images/favicon-32x32.png?v=M44lzPylqQ" sizes="32x32">
-<link rel="icon" type="image/png" href="{{ base_path }}/images/android-chrome-192x192.png?v=M44lzPylqQ" sizes="192x192">
-<link rel="icon" type="image/png" href="{{ base_path }}/images/favicon-96x96.png?v=M44lzPylqQ" sizes="96x96">
-<link rel="icon" type="image/png" href="{{ base_path }}/images/favicon-16x16.png?v=M44lzPylqQ" sizes="16x16">
-<link rel="manifest" href="{{ base_path }}/images/manifest.json?v=M44lzPylqQ">
-<link rel="mask-icon" href="{{ base_path }}/images/safari-pinned-tab.svg?v=M44lzPylqQ" color="#000000">
-<link rel="shortcut icon" href="/images/favicon.ico?v=M44lzPylqQ">
 <meta name="msapplication-TileColor" content="#000000">
-<meta name="msapplication-TileImage" content="{{ base_path }}/images/mstile-144x144.png?v=M44lzPylqQ">
-<meta name="msapplication-config" content="{{ base_path }}/images/browserconfig.xml?v=M44lzPylqQ">
+<meta name="msapplication-TileImage" content="{{ '/images/mstile-144x144.png?v=M44lzPylqQ' | relative_url }}">
+<meta name="msapplication-config" content="{{ '/images/browserconfig.xml?v=M44lzPylqQ' | relative_url }}">
 <meta name="theme-color" content="#ffffff">
-<link rel="stylesheet" href="{{ base_path }}/assets/css/academicons.css"/>
 
-<script type="text/x-mathjax-config"> MathJax.Hub.Config({ TeX: { equationNumbers: { autoNumber: "all" } } }); </script>
+<link rel="stylesheet" href="{{ '/assets/css/academicons.css' | relative_url }}">
+
 <script type="text/x-mathjax-config">
   MathJax.Hub.Config({
+    TeX: {
+      equationNumbers: {
+        autoNumber: "all"
+      }
+    },
     tex2jax: {
-      inlineMath: [ ['$','$'], ["\\(","\\)"] ],
+      inlineMath: [["$", "$"], ["\\(", "\\)"]],
       processEscapes: true
     }
   });
 </script>
-<script src='https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.4/latest.js?config=TeX-MML-AM_CHTML' async></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.4/latest.js?config=TeX-MML-AM_CHTML" async></script>
 
-<!-- end custom head snippets -->
+
+<style>
+  /* =========================================================
+     Masthead language switch and school logo
+     顶部导航：中英文切换与学校 logo
+     ========================================================= */
+
+  .masthead .greedy-nav {
+    display: flex;
+    align-items: center;
+  }
+
+  .masthead .visible-links {
+    flex: 1 1 auto;
+  }
+
+  .masthead__menu-lang a {
+    color: #0066cc;
+    font-weight: 600;
+  }
+
+  /* =========================================================
+   Navigation language switch spacing
+   让 Homepage / 首页 与 中文 / English 靠近，
+   并让语言切换项与后续导航项拉开距离
+   ========================================================= */
+
+/* 缩小 Homepage / 首页 与 中文 / English 之间的距离 */
+.masthead__menu-home-item {
+  margin-right: -16px !important;
+  padding-right: -16px !important;
+}
+
+/* 中文 / English 后面加大间距 */
+.masthead__menu-lang {
+  margin-left: 0 !important;
+  margin-right: 48px !important;
+  padding-left: 0 !important;
+}
+
+/* 语言切换本身可以稍微突出一点 */
+.masthead__menu-lang a {
+  color: #0066cc;
+  font-weight: 700;
+}
+
+/* 桌面端可稍微拉大语言项与后续导航的距离 */
+@media screen and (min-width: 1025px) {
+  .masthead__menu-lang {
+    margin-right: 36px !important;
+  }
+}
+
+/* 平板和手机端不要间距过大，避免挤压导航 */
+@media screen and (max-width: 768px) {
+  .masthead__menu-home-item {
+    margin-right: 2px !important;
+    padding-right: 2px !important;
+  }
+
+  .masthead__menu-lang {
+    margin-right: 16px !important;
+  }
+}
+
+  .masthead__school-logo {
+    display: flex;
+    flex: 0 0 auto;
+    align-items: center;
+    margin-left: auto;
+    padding-left: 18px;
+    text-decoration: none;
+  }
+
+  .masthead__school-logo img {
+    display: block;
+    width: auto;
+    height: 34px;
+    max-width: 230px;
+    object-fit: contain;
+  }
+
+  @media screen and (max-width: 1280px) {
+    .masthead__school-logo img {
+      height: 30px;
+      max-width: 190px;
+    }
+  }
+
+  /* 手机端导航已经较拥挤，建议隐藏学校长条 logo */
+  @media screen and (max-width: 768px) {
+    .masthead__school-logo {
+      display: none;
+    }
+  }
+</style>
