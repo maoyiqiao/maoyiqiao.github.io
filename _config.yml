@@ -11,9 +11,9 @@ title                    : "Yiqiao Mao"
 title_separator          : "-"
 name                     : &name "Yiqiao Mao"
 description              : &description "Yiqiao Mao (毛奕桥), Zhengzhou University. Multi-modal clustering, continual learning, information bottleneck."
-url                      : https://yqmao1.github.io # the base hostname & protocol for your site
-baseurl                  : "/yqmao.github.io" # the subpath of your site, e.g. "/blog"
-repository               : "yqmao1/yqmao.github.io"
+url                      : https://maoyiqiao.github.io # the base hostname & protocol for your site
+baseurl                  : "" # the subpath of your site, e.g. "/blog"
+repository               : "maoyiqiao/maoyiqiao.github.io"
 teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
 breadcrumbs              : false # true, false (default)
 words_per_minute         : 160
