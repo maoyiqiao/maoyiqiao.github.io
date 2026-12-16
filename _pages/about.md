@@ -51,11 +51,7 @@ Feel free to contact me via <a href="mailto:yqmao@zzu.edu.cn">email</a>. I welco
 
   <div class="publication-card">
     <div class="publication-image">
-      <div class="publication-tile">
-        <span class="tile-venue conf">AAAI 2027</span>
-        <span class="tile-name">scLCAN</span>
-        <span class="tile-topic">Lifelong single-cell multi-omics clustering</span>
-      </div>
+      <img src="{{ '/images/publications/sclcan.jpg' | relative_url }}" alt="scLCAN framework" loading="lazy">
     </div>
     <div class="publication-content">
       <div class="publication-title">
@@ -65,18 +61,14 @@ Feel free to contact me via <a href="mailto:yqmao@zzu.edu.cn">email</a>. I welco
         Xiaoqiang Yan, Hongju Hu, Zhen Tian, <strong>Yiqiao Mao*</strong>
       </div>
       <div class="publication-venue">
-        Proceedings of the AAAI Conference on Artificial Intelligence (AAAI), 2027.
+        Proceedings of the AAAI Conference on Artificial Intelligence (AAAI), 2027. (CCF-A)
       </div>
     </div>
   </div>
 
   <div class="publication-card">
     <div class="publication-image">
-      <div class="publication-tile">
-        <span class="tile-venue">Technologies 2026</span>
-        <span class="tile-name">BMCM</span>
-        <span class="tile-topic">Balanced multi-modal clustering</span>
-      </div>
+      <img src="{{ '/images/publications/bmcm.jpg' | relative_url }}" alt="BMCM framework" loading="lazy">
     </div>
     <div class="publication-content">
       <div class="publication-title">
@@ -86,18 +78,14 @@ Feel free to contact me via <a href="mailto:yqmao@zzu.edu.cn">email</a>. I welco
         Xiao Zhang, Rongcai Zhao, Kai Nie, <strong>Yiqiao Mao*</strong>
       </div>
       <div class="publication-venue">
-        Technologies, 2026. <a href="https://github.com/yqmao-research/BMCM" target="_blank" rel="noopener">[Code]</a>
+        Technologies, 2026. (JCR Q1, IF: 5.2) <a href="https://github.com/yqmao-research/BMCM" target="_blank" rel="noopener">[Code]</a>
       </div>
     </div>
   </div>
 
   <div class="publication-card">
     <div class="publication-image">
-      <div class="publication-tile">
-        <span class="tile-venue">TII 2025</span>
-        <span class="tile-name long">Nonredundant Clustering</span>
-        <span class="tile-topic">Sufficiency complementary mining</span>
-      </div>
+      <img src="{{ '/images/publications/mnrc.jpg' | relative_url }}" alt="Nonredundant Clustering framework" loading="lazy">
     </div>
     <div class="publication-content">
       <div class="publication-title">
@@ -107,18 +95,14 @@ Feel free to contact me via <a href="mailto:yqmao@zzu.edu.cn">email</a>. I welco
         <strong>Yiqiao Mao</strong>, Xiaoqiang Yan, Qiang Guo*, Yangdong Ye*
       </div>
       <div class="publication-venue">
-        IEEE Transactions on Industrial Informatics, 2025.
+        IEEE Transactions on Industrial Informatics, 2025. (中科院 1 区 SCI, IF: 9.8)
       </div>
     </div>
   </div>
 
   <div class="publication-card">
     <div class="publication-image">
-      <div class="publication-tile">
-        <span class="tile-venue">KBS 2025</span>
-        <span class="tile-name">ProNet</span>
-        <span class="tile-topic">Multimodal lifelong clustering</span>
-      </div>
+      <img src="{{ '/images/publications/pronet.jpg' | relative_url }}" alt="ProNet framework" loading="lazy">
     </div>
     <div class="publication-content">
       <div class="publication-title">
@@ -128,18 +112,14 @@ Feel free to contact me via <a href="mailto:yqmao@zzu.edu.cn">email</a>. I welco
         <strong>Yiqiao Mao</strong>, Zirui Hu, Qiang Guo, Xiaoqiang Yan, Yangdong Ye
       </div>
       <div class="publication-venue">
-        Knowledge-Based Systems, 2025.
+        Knowledge-Based Systems, 2025. (中科院 1 区 SCI, IF: 8.0)
       </div>
     </div>
   </div>
 
   <div class="publication-card">
     <div class="publication-image">
-      <div class="publication-tile">
-        <span class="tile-venue">PR 2024</span>
-        <span class="tile-name long">Cross-Modal Twin Network</span>
-        <span class="tile-topic">Contrastive cross-modal clustering</span>
-      </div>
+      <img src="{{ '/images/publications/3ctnet.jpg' | relative_url }}" alt="Cross-Modal Twin Network framework" loading="lazy">
     </div>
     <div class="publication-content">
       <div class="publication-title">
@@ -149,18 +129,14 @@ Feel free to contact me via <a href="mailto:yqmao@zzu.edu.cn">email</a>. I welco
         <strong>Yiqiao Mao</strong>, Xiaoqiang Yan, Shizhe Hu, Yangdong Ye
       </div>
       <div class="publication-venue">
-        Pattern Recognition, 2024. <a href="https://github.com/yiqiaomao/3CTnet" target="_blank" rel="noopener">[Code]</a>
+        Pattern Recognition, 2024. (中科院 1 区 SCI, IF: 9.1) <a href="https://github.com/yiqiaomao/3CTnet" target="_blank" rel="noopener">[Code]</a>
       </div>
     </div>
   </div>
 
   <div class="publication-card">
     <div class="publication-image">
-      <div class="publication-tile">
-        <span class="tile-venue">AEI 2024</span>
-        <span class="tile-name long">Social Media Streams</span>
-        <span class="tile-topic">Memory-aware continual learning</span>
-      </div>
+      <img src="{{ '/images/publications/macl.jpg' | relative_url }}" alt="Social Media Streams framework" loading="lazy">
     </div>
     <div class="publication-content">
       <div class="publication-title">
@@ -170,18 +146,14 @@ Feel free to contact me via <a href="mailto:yqmao@zzu.edu.cn">email</a>. I welco
         <strong>Yiqiao Mao</strong>, Xiaoqiang Yan, Zirui Hu, Xuguang Zhang, Yangdong Ye
       </div>
       <div class="publication-venue">
-        Advanced Engineering Informatics, 2024. <a href="https://github.com/yiqiaomao/ProNet" target="_blank" rel="noopener">[Code]</a>
+        Advanced Engineering Informatics, 2024. (中科院 1 区 SCI, IF: 11.5) <a href="https://github.com/yiqiaomao/ProNet" target="_blank" rel="noopener">[Code]</a>
       </div>
     </div>
   </div>
 
   <div class="publication-card">
     <div class="publication-image">
-      <div class="publication-tile">
-        <span class="tile-venue">TMM 2024</span>
-        <span class="tile-name">ConGMC</span>
-        <span class="tile-topic">Consistency-guided multimodal clustering</span>
-      </div>
+      <img src="{{ '/images/publications/congmc.jpg' | relative_url }}" alt="ConGMC framework" loading="lazy">
     </div>
     <div class="publication-content">
       <div class="publication-title">
@@ -191,18 +163,14 @@ Feel free to contact me via <a href="mailto:yqmao@zzu.edu.cn">email</a>. I welco
         <strong>Yiqiao Mao</strong>, Xiaoqiang Yan, Jiaming Liu, Yangdong Ye
       </div>
       <div class="publication-venue">
-        IEEE Transactions on Multimedia, 2024. <a href="https://github.com/yiqiaomao/ConGMC" target="_blank" rel="noopener">[Code]</a>
+        IEEE Transactions on Multimedia, 2024. (中科院 1 区 SCI, IF: 9.9) <a href="https://github.com/yiqiaomao/ConGMC" target="_blank" rel="noopener">[Code]</a>
       </div>
     </div>
   </div>
 
   <div class="publication-card">
     <div class="publication-image">
-      <div class="publication-tile">
-        <span class="tile-venue conf">AAAI 2021</span>
-        <span class="tile-name">DMIM</span>
-        <span class="tile-topic">Mutual information maximin</span>
-      </div>
+      <img src="{{ '/images/publications/dmim.jpg' | relative_url }}" alt="DMIM framework" loading="lazy">
     </div>
     <div class="publication-content">
       <div class="publication-title">
@@ -212,7 +180,7 @@ Feel free to contact me via <a href="mailto:yqmao@zzu.edu.cn">email</a>. I welco
         <strong>Yiqiao Mao</strong>, Xiaoqiang Yan, Qiang Guo, Yangdong Ye
       </div>
       <div class="publication-venue">
-        Proceedings of the AAAI Conference on Artificial Intelligence (AAAI), 2021. <a href="https://github.com/yiqiaomao/DMIM" target="_blank" rel="noopener">[Code]</a>
+        Proceedings of the AAAI Conference on Artificial Intelligence (AAAI), 2021. (CCF-A) <a href="https://github.com/yiqiaomao/DMIM" target="_blank" rel="noopener">[Code]</a>
       </div>
     </div>
   </div>
@@ -232,7 +200,7 @@ Feel free to contact me via <a href="mailto:yqmao@zzu.edu.cn">email</a>. I welco
         Xiaoqiang Yan, <strong>Yiqiao Mao</strong>, Yangdong Ye, Hui Yu
       </div>
       <div class="publication-venue">
-        IEEE Transactions on Systems, Man, and Cybernetics: Systems, 2025.
+        IEEE Transactions on Systems, Man, and Cybernetics: Systems, 2025. (中科院 1 区 SCI, IF: 8.4)
       </div>
     </div>
   </div>
@@ -246,7 +214,7 @@ Feel free to contact me via <a href="mailto:yqmao@zzu.edu.cn">email</a>. I welco
         Xiaoqiang Yan, <strong>Yiqiao Mao</strong>, Mingyuan Li, Yangdong Ye, Hui Yu
       </div>
       <div class="publication-venue">
-        IEEE Transactions on Cybernetics, 2024.
+        IEEE Transactions on Cybernetics, 2024. (中科院 1 区 SCI, IF: 11.3)
       </div>
     </div>
   </div>
@@ -260,7 +228,7 @@ Feel free to contact me via <a href="mailto:yqmao@zzu.edu.cn">email</a>. I welco
         Xiaoqiang Yan, <strong>Yiqiao Mao</strong>, Yangdong Ye, Hui Yu
       </div>
       <div class="publication-venue">
-        IEEE Transactions on Neural Networks and Learning Systems, 2024.
+        IEEE Transactions on Neural Networks and Learning Systems, 2024. (中科院 1 区 SCI, IF: 9.7)
       </div>
     </div>
   </div>
@@ -274,7 +242,7 @@ Feel free to contact me via <a href="mailto:yqmao@zzu.edu.cn">email</a>. I welco
         Xiaoqiang Yan, Yingtao Gan, <strong>Yiqiao Mao</strong>, Yangdong Ye, Hui Yu
       </div>
       <div class="publication-venue">
-        Proceedings of the AAAI Conference on Artificial Intelligence (AAAI), 2024.
+        Proceedings of the AAAI Conference on Artificial Intelligence (AAAI), 2024. (CCF-A)
       </div>
     </div>
   </div>
@@ -288,7 +256,7 @@ Feel free to contact me via <a href="mailto:yqmao@zzu.edu.cn">email</a>. I welco
         Xiaoqiang Yan, Zhixiang Jin, <strong>Yiqiao Mao</strong>, Yangdong Ye, Hui Yu
       </div>
       <div class="publication-venue">
-        Neural Networks, 2024.
+        Neural Networks, 2024. (中科院 2 区 SCI, IF: 7.2)
       </div>
     </div>
   </div>
@@ -302,7 +270,7 @@ Feel free to contact me via <a href="mailto:yqmao@zzu.edu.cn">email</a>. I welco
         Jiaming Liu, <strong>Yiqiao Mao</strong>, Zhen Huang, Yangdong Ye
       </div>
       <div class="publication-venue">
-        Knowledge-Based Systems, 2023.
+        Knowledge-Based Systems, 2023. (中科院 1 区 SCI, IF: 8.0)
       </div>
     </div>
   </div>
@@ -316,7 +284,7 @@ Feel free to contact me via <a href="mailto:yqmao@zzu.edu.cn">email</a>. I welco
         Xiaoqiang Yan, <strong>Yiqiao Mao</strong>, Yangdong Ye, Hui Yu, Fei-Yue Wang
       </div>
       <div class="publication-venue">
-        Information Sciences, 2022.
+        Information Sciences, 2022. (中科院 2 区 SCI, IF: 6.0)
       </div>
     </div>
   </div>
@@ -330,7 +298,7 @@ Feel free to contact me via <a href="mailto:yqmao@zzu.edu.cn">email</a>. I welco
         Xiaoqiang Yan, Shizhe Hu, <strong>Yiqiao Mao</strong>, Yangdong Ye, Hui Yu
       </div>
       <div class="publication-venue">
-        Neurocomputing, 2021.
+        Neurocomputing, 2021. (中科院 2 区 SCI, IF: 6.7)
       </div>
     </div>
   </div>
@@ -344,7 +312,7 @@ Feel free to contact me via <a href="mailto:yqmao@zzu.edu.cn">email</a>. I welco
         Xiaoqiang Yan, <strong>Yiqiao Mao</strong>, Shizhe Hu, Yangdong Ye
       </div>
       <div class="publication-venue">
-        Proceedings of the SIAM International Conference on Data Mining (SDM), 2020.
+        Proceedings of the SIAM International Conference on Data Mining (SDM), 2020. (CCF-B)
       </div>
     </div>
   </div>
@@ -358,7 +326,7 @@ Feel free to contact me via <a href="mailto:yqmao@zzu.edu.cn">email</a>. I welco
         Xiaoqiang Yan, Yangdong Ye, <strong>Yiqiao Mao</strong>, Hui Yu
       </div>
       <div class="publication-venue">
-        IEEE Access, 2019.
+        IEEE Access, 2019. (SCI, IF: 4.2)
       </div>
     </div>
   </div>
